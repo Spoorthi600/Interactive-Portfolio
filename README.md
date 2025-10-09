@@ -1,0 +1,1 @@
+A dynamic and personalized portfolio website built using **HTML**, **CSS**, and **JavaScript**. This project solves a common problem faced by developers: traditional resumes lack interactivity and visual appeal. With smooth navigation, animations, and responsive design, this portfolio helps showcase skills and projects in an engaging way
